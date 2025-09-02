@@ -1,0 +1,2 @@
+# Malik-
+Learn and earn 
